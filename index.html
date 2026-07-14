@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chrome Screen Recorder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="recorder-container">
+        <h1> Screen Recorder</h1>
+        
+        <div class="video-wrapper">
+            <video id="preview" autoplay muted playsinline></video>
+            <div id="status-badge" class="badge">Ready</div>
+        </div>
+
+        <div class="controls">
+            <button id="start-btn" class="btn btn-start">Start Recording</button>
+            <button id="pause-btn" class="btn btn-pause" disabled>Pause</button>
+            <button id="resume-btn" class="btn btn-resume" disabled>Resume</button>
+            <button id="stop-btn" class="btn btn-stop" disabled>Stop</button>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
